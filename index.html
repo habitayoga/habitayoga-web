@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habita Yoga by Sandra</title>
+<meta name="claude:search" content="Website of Habita Yoga by Sandra: a one-page yoga teacher site in English and Spanish, shown in the visitor's own language, with classes, pricing by credits, workshops, retreats coming soon, an about section and a booking form that opens WhatsApp. Cream, green and terracotta with line drawings and photos.">
+<meta name="description" content="Calm, breath-led yoga with Sandra: private online classes in English and Spanish, workshops and gatherings. Your first online class is free.">
+<link rel="canonical" href="https://habitayoga.com/">
+<link rel="alternate" hreflang="en" href="https://habitayoga.com/">
+<link rel="alternate" hreflang="es" href="https://habitayoga.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://habitayoga.com/">
+<meta name="theme-color" content="#F6F0E4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Habita Yoga by Sandra">
+<meta property="og:description" content="Calm, breath-led yoga online, in English and Spanish. Your first class is free.">
+<meta property="og:url" content="https://habitayoga.com/">
+<meta property="og:image" content="https://habitayoga.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/jost-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jost-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/jost-latin-500-normal.woff2) format('woff2')}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:#F6F0E4}
+a{color:#A5532F;transition:opacity .25s}a:hover{opacity:.8}
+
+.navwrap{position:sticky;top:0;z-index:10;background:rgba(246,240,228,.92);backdrop-filter:blur(8px)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+.hero-art .lotus path{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 3.2s ease forwards}
+.hero-art .lotus path:nth-child(2){animation-delay:.3s}.hero-art .lotus path:nth-child(3){animation-delay:.3s}
+.hero-art .lotus path:nth-child(4){animation-delay:.6s}.hero-art .lotus path:nth-child(5){animation-delay:.6s}
+.hero-art .moon{animation:float 7s ease-in-out infinite;transform-origin:center}
+.hero-art{animation:breathe 9s ease-in-out infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid #A5532F;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero-art,.hero-art *{animation:none!important;stroke-dashoffset:0!important}}
+.logo{display:block;border-radius:50%}
+@media (max-width:760px){
+.navwrap header{padding:12px 20px!important}
+.navwrap nav a:last-child{padding:10px 18px!important;white-space:nowrap}
+#top{padding-top:24px!important;padding-bottom:64px!important}
+#about,#classes,#how,#pricing,#circles,#retreats,#book{padding-top:72px!important;padding-bottom:72px!important}
+}
+.nr{display:flex;align-items:center;gap:18px}
+.lg{position:relative;display:flex;align-items:center;gap:7px;min-height:44px;font-size:15px;color:#2F3E33}
+.lg select{font:inherit;color:inherit;background:transparent;border:0;border-radius:8px;min-height:44px;max-width:112px;cursor:pointer}
+#about span[style*="font-size: 30px"]{overflow-wrap:normal}
+@media (max-width:420px){#about span[style*="font-size: 30px"]{font-size:23px!important}}
+.other{font-family:'Jost',system-ui,sans-serif;background:#2F3E33;color:#F6F0E4;text-align:center;font-size:15px;padding:10px 20px}.other a{color:#F6F0E4}
+@media (max-width:1080px){html{scroll-padding-top:150px}.navwrap header{flex-wrap:wrap!important;row-gap:12px!important;padding-top:16px!important;padding-bottom:12px!important}.nr{width:100%}.navwrap nav{flex:1;min-width:0;flex-wrap:nowrap!important;overflow-x:auto;gap:16px!important;scrollbar-width:none;padding:2px 0}.navwrap nav::-webkit-scrollbar{display:none}.navwrap nav a{white-space:nowrap;flex:none}.navwrap nav a:last-child{margin-left:auto}}
+@media (max-width:760px){
+.nr{gap:4px}.lg{width:44px;justify-content:center}.lg select{position:absolute;inset:0;width:100%;max-width:none;opacity:0}
+.lg:focus-within{outline:2px solid #A5532F;border-radius:8px}
+.navwrap header{gap:8px!important}.navwrap header>a{gap:8px!important}.navwrap header>a .logo{width:44px;height:44px}.navwrap header>a span span:first-child{font-size:21px!important;letter-spacing:.5px!important;white-space:nowrap}
+.navwrap nav a:last-child{font-size:14px;padding:9px 14px!important}
+}
+[data-page]:not(.on):not([data-page=all]){display:none!important}
+.navwrap nav a[aria-current=page]{color:#A5532F!important;text-decoration:underline!important;text-underline-offset:6px}
+.gal{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.gal>*{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px;display:block;background:#CFDDC4}
+@media (max-width:760px){.gal{grid-template-columns:repeat(2,1fr);gap:10px}.gal>*{border-radius:14px}}
+.gtag{position:relative;border-radius:20px;overflow:hidden}.gtag video{width:100%;height:100%;object-fit:cover;display:block}.gtag span{position:absolute;left:10px;bottom:10px;background:rgba(246,240,228,.92);color:#2F3E33;font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px}
+</style>
+</head>
+<body>
+<div style="font-family: 'Jost', system-ui, sans-serif; color: #2F3E33; background: #F6F0E4; font-size: 17px; line-height: 1.65; font-weight: 400; overflow-x: clip">
+
+<!-- NAV -->
+<div class="navwrap"><header style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #2F3E33">
+<img class="logo" src="img/logo.png" alt="" width="56" height="56">
+<span style="display: flex; flex-direction: column; line-height: 1.1">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 500; letter-spacing: 1px">Habita Yoga</span>
+<span style="font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: #52694F">by Sandra</span>
+</span>
+</a>
+<div class="nr"><nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px">
+<a href="#about" style="color: #2F3E33; text-decoration: none">About</a>
+<a href="#classes" style="color: #2F3E33; text-decoration: none">Classes</a>
+<a href="#pricing" style="color: #2F3E33; text-decoration: none">Pricing</a>
+<a href="#circles" style="color: #2F3E33; text-decoration: none">Workshops</a>
+<a href="#collab" style="color: #2F3E33; text-decoration: none">Collaborations</a>
+<a href="#retreats" style="color: #2F3E33; text-decoration: none">Retreats</a>
+<a href="#book" style="background: #A5532F; color: #FBF7EF; text-decoration: none; padding: 12px 24px; border-radius: 999px; min-height: 20px">Book a class</a>
+</nav><label class="lg" data-nt translate="no"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg><select id="lang" aria-label="Language"><option value="en">English</option><option value="es">Español</option></select></label></div>
+</header></div>
+
+<!-- HERO -->
+<section class="rv" id="top" data-page="home" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 96px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #52694F">Online yoga · Workshops · Gatherings</p>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(48px, 6vw, 84px); line-height: 1.02; color: #2F3E33">Make your practice <span style="font-style: italic; color: #A5532F">your safe place</span>.</h1>
+<p style="margin: 0; max-width: 470px; font-size: 19px; font-weight: 300; color: #3E4F42">Hatha flow, vinyasa, restorative, yin and pranayama — taught live online, wherever you are in the world. Slow down, move with intention and come back to yourself.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#book" style="background: #A5532F; color: #FBF7EF; text-decoration: none; padding: 16px 30px; border-radius: 999px; font-weight: 500">Book your free first class</a>
+<a href="#circles" style="border: 1px solid #2F3E33; color: #2F3E33; text-decoration: none; padding: 15px 30px; border-radius: 999px; font-weight: 500">See the workshops</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; padding-top: 8px; font-size: 14px; color: #52694F">
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #8FA585"></span>Live online</span>
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #A5532F"></span>In person when travelling</span>
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #8FA585"></span>Classes in English &amp; Spanish</span>
+</div>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<svg class="hero-art" viewBox="0 0 520 520" style="width: 100%; max-width: 520px; height: auto" fill="none" aria-hidden="true">
+<circle cx="260" cy="260" r="230" fill="#CFDDC4"></circle>
+<circle cx="260" cy="260" r="248" stroke="#8FA585" stroke-width="1" stroke-dasharray="2 9"></circle>
+<path class="moon" d="M405 70 A70 70 0 1 0 470 175 A55 55 0 1 1 405 70 Z" stroke="#A5532F" stroke-width="1.6"></path>
+<g class="lotus" stroke="#2F3E33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M260 170 C 232 215, 232 275, 260 330 C 288 275, 288 215, 260 170 Z"></path>
+<path d="M260 330 C 215 312, 188 268, 192 222 C 228 238, 252 280, 260 330"></path>
+<path d="M260 330 C 305 312, 332 268, 328 222 C 292 238, 268 280, 260 330"></path>
+<path d="M260 330 C 205 332, 150 306, 132 268 C 178 262, 226 290, 260 330"></path>
+<path d="M260 330 C 315 332, 370 306, 388 268 C 342 262, 294 290, 260 330"></path>
+</g>
+<path d="M110 360 C 180 380, 340 380, 410 360" stroke="#2F3E33" stroke-width="1.2" stroke-linecap="round"></path>
+<path d="M80 400 C 170 430, 350 430, 440 400" stroke="#8FA585" stroke-width="1.2" stroke-linecap="round"></path>
+<path d="M140 438 C 210 455, 310 455, 380 438" stroke="#A5532F" stroke-width="1.2" stroke-linecap="round"></path>
+<g stroke="#52694F" stroke-width="1.3" stroke-linecap="round">
+<path d="M70 230 C 60 180, 80 130, 120 110"></path>
+<path d="M95 175 C 70 170, 62 150, 66 140 C 86 142, 98 158, 95 175 Z"></path>
+<path d="M84 205 C 104 196, 112 176, 108 166 C 90 170, 82 188, 84 205 Z"></path>
+<path d="M104 138 C 84 128, 82 110, 86 100 C 104 106, 110 122, 104 138 Z"></path>
+</g>
+<g fill="#2F3E33">
+<circle cx="150" cy="90" r="3"></circle>
+<circle cx="172" cy="70" r="2"></circle>
+<circle cx="450" cy="300" r="3"></circle>
+<circle cx="470" cy="330" r="2"></circle>
+<circle cx="56" cy="320" r="2.5"></circle>
+</g>
+<g fill="#A5532F">
+<circle cx="360" cy="140" r="3"></circle>
+<circle cx="200" cy="140" r="2"></circle>
+<circle cx="430" cy="250" r="2"></circle>
+</g>
+</svg>
+</div>
+</section>
+
+<!-- STYLES STRIP -->
+<div data-page="home" style="background: #2F3E33; color: #EFE6D4; padding: 22px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 18px 36px; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-style: italic">
+<span>Hatha Flow</span><span style="width: 5px; height: 5px; border-radius: 50%; background: #C88B6E"></span>
+<span>Vinyasa</span><span style="width: 5px; height: 5px; border-radius: 50%; background: #C88B6E"></span>
+<span>Restorative</span><span style="width: 5px; height: 5px; border-radius: 50%; background: #C88B6E"></span>
+<span>Yin</span><span style="width: 5px; height: 5px; border-radius: 50%; background: #C88B6E"></span>
+<span>Pranayama</span><span style="width: 5px; height: 5px; border-radius: 50%; background: #C88B6E"></span>
+<span>Workshops</span>
+</div>
+</div>
+
+<!-- ABOUT -->
+<section class="rv" id="about" data-page="about" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 72px; align-items: center">
+<div style="position: relative; display: flex; justify-content: center">
+<img src="img/sandra.jpg" alt="Sandra smiling" data-alt="alt1" width="580" height="725" style="width: 100%; max-width: 420px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 220px 220px 24px 24px; display: block">
+<svg viewBox="0 0 100 100" style="position: absolute; right: 4%; bottom: -24px; width: 110px; height: 110px" fill="none" aria-hidden="true">
+<circle cx="50" cy="50" r="46" fill="#F6F0E4" stroke="#A5532F" stroke-width="1.2"></circle>
+<path d="M58 22 A28 28 0 1 0 58 78 A22 28 0 1 1 58 22 Z" stroke="#2F3E33" stroke-width="1.4"></path>
+</svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #52694F">About</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.08">Hello, welcome to my space.</h2>
+<p style="margin: 0; font-weight: 300; font-size: 18px">I'm Sandra, a qualified yoga teacher from Spain. I've taught students from all over the world. I taught my first classes in Australia, at a range of hotels and studios, and today I'm living in Bali and teaching online, so the practice can travel with you wherever you are.</p>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 28px; line-height: 1.2; color: #A5532F">Why did I choose Habita Yoga?</p>
+<p style="margin: 0; font-weight: 300; font-size: 18px">To inhabit is to live fully in your body, your breath and your days. My classes blend movement with conscious breathing in every posture, to calm your nervous system so you leave feeling lighter and at peace.</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding-top: 12px; border-top: 1px solid #C9D6C0">
+<div style="display: flex; flex-direction: column; padding-top: 16px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 30px; color: #A5532F">Bali</span><span style="font-size: 14px; color: #52694F">Yoga Teacher Training 2024 · Online yoga therapy 2025</span></div>
+<div style="display: flex; flex-direction: column; padding-top: 16px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 30px; color: #A5532F">Australia</span><span style="font-size: 14px; color: #52694F">My first classes, at hotels and studios in Port Douglas and Sydney</span></div>
+<div style="display: flex; flex-direction: column; padding-top: 16px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 30px; color: #A5532F">Online</span><span style="font-size: 14px; color: #52694F">Wherever you are, you'll always feel supported</span></div>
+</div>
+</div>
+</section>
+
+<!-- STORY -->
+<section class="rv" id="story" data-page="about" style="max-width: 820px; margin: 0 auto; padding: 0 24px 100px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #52694F">My story</p>
+<h2 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(34px, 4vw, 50px); line-height: 1.08">How yoga found me</h2>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.3; color: #A5532F">Hi, I'm Sandra, a yoga teacher from Spain, currently living in Bali.</p>
+<p style="margin: 0; font-weight: 300; font-size: 18px">Three years ago, my life looked very different. I was constantly rushing, living with stress and anxiety, always thinking about what was next without really experiencing what was happening in front of me. Somewhere along the way, I realised how disconnected I had become from my body and from myself. I didn't know how to listen to what my body needed, and I didn't know how to stop. That's when yoga came into my life. It taught me something as simple as how to breathe consciously, and with every breath, I began to come back to myself a little more. For the first time in a long time, I started to discover what it felt like to be truly present.</p>
+<p style="margin: 0; font-weight: 300; font-size: 18px">In 2024, I knew I needed a change. I travelled to Bali to deepen my practice and complete my yoga teacher training, without knowing how much that decision would change the direction of my life. I went on to teach my first classes in Australia, which was my home for three years, and I remember feeling that, for the first time, I was genuinely choosing myself. I was doing something I had once only dreamed of. Sharing yoga with people from different parts of the world made me realise how much I wanted to help others discover what this practice had given me.</p>
+<p style="margin: 0; font-weight: 300; font-size: 18px">Over time, yoga became much more than something I practised on a mat. It became a way of life. It changed the way I listen to my body, the way I respond to difficult moments and, above all, the relationship I have with myself. Having experienced anxiety and panic attacks, I know how difficult it can be to find calm when your mind won't slow down. Yoga hasn't made those difficult moments disappear, but it has taught me how to navigate them with more awareness, patience and compassion. It has helped me find a sense of safety within myself, and that's one of the most meaningful things I hope to share through my teaching.</p>
+<p style="margin: 0; font-weight: 300; font-size: 18px">As a certified yoga teacher with additional training in Yoga Therapy, I want my classes to be a space where you can feel comfortable being exactly who you are. You don't need to be flexible, have any previous experience or know how to meditate. I want you to enjoy the practice, to look forward to that little moment of your day that belongs entirely to you, and gradually discover how what you learn on the mat can become part of your everyday life. Wherever you are in your journey, whether we practise together in Bali or connect online from different parts of the world, my intention is to guide and support you as you build a deeper connection with yourself.</p>
+<p style="margin: 0; font-weight: 300; font-size: 18px">Perhaps you recognise a little of yourself in my story. If you do, I would love to share this journey with you.</p>
+<p style="margin: 8px 0 0; font-weight: 300; font-size: 18px">With love,<br><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 32px; color: #A5532F">Sandra</span></p>
+</section>
+
+<!-- GALLERY -->
+<section class="rv" id="gallery" data-page="about" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 120px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #52694F">Gallery</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(34px, 4vw, 50px); line-height: 1.08">Moments on the mat</h2>
+</div>
+<div class="gal">
+<video src="img/v1.mp4" poster="img/v1.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+<img src="img/g1.jpg" alt="" loading="lazy">
+<video src="img/v2.mp4" poster="img/v2.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+<img src="img/g2.jpg" alt="" loading="lazy">
+<video src="img/v5.mp4" poster="img/v5.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+<div class="gtag"><video src="img/v6.mp4" poster="img/v6.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Private classes</span></div>
+<img src="img/g3.jpg" alt="" loading="lazy">
+<video src="img/v4.mp4" poster="img/v4.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+<img src="img/g4.jpg" alt="" loading="lazy">
+<img src="img/g5.jpg" alt="" loading="lazy">
+</div>
+</section>
+
+<!-- CLASSES -->
+<section class="rv" id="classes" data-page="classes" style="background: #CFDDC4; padding: 120px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 620px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #52694F">Classes</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.08">Five ways to practise</h2>
+</div>
+<p style="margin: 0; max-width: 420px; font-weight: 300">Every class is available live online, and in person when I'm in your city. Choose the style that fits your energy today.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px">
+
+<article class="rv" style="background: #F6F0E4; border-radius: 24px; padding: 32px 26px; display: flex; flex-direction: column; gap: 14px">
+<svg viewBox="0 0 48 48" style="width: 44px; height: 44px" fill="none" stroke="#2F3E33" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="24" r="10"></circle><path d="M24 4v6M24 38v6M4 24h6M38 24h6M10 10l4 4M34 34l4 4M38 10l-4 4M14 34l-4 4"></path></svg>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px">Hatha Flow</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 300">Steady postures linked by breath. Strength, balance and alignment at a gentle pace.</p>
+<span style="margin-top: auto; font-size: 13px; color: #52694F">60 min · All levels</span>
+</article>
+
+<article class="rv" style="background: #F6F0E4; border-radius: 24px; padding: 32px 26px; display: flex; flex-direction: column; gap: 14px">
+<svg viewBox="0 0 48 48" style="width: 44px; height: 44px" fill="none" stroke="#2F3E33" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M4 30c6-10 12-10 20 0s14 10 20 0"></path><path d="M4 20c6-10 12-10 20 0s14 10 20 0" stroke="#A5532F"></path></svg>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px">Vinyasa</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 300">A dynamic, flowing sequence where every movement follows an inhale or an exhale.</p>
+<span style="margin-top: auto; font-size: 13px; color: #52694F">60 min · Intermediate</span>
+</article>
+
+<article class="rv" style="background: #F6F0E4; border-radius: 24px; padding: 32px 26px; display: flex; flex-direction: column; gap: 14px">
+<svg viewBox="0 0 48 48" style="width: 44px; height: 44px" fill="none" stroke="#2F3E33" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M30 8a16 16 0 1 0 10 26A13 13 0 1 1 30 8z"></path></svg>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px">Restorative</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 300">Supported, restful shapes to calm the nervous system and release tension.</p>
+<span style="margin-top: auto; font-size: 13px; color: #52694F">60 min · All levels</span>
+</article>
+
+<article class="rv" style="background: #F6F0E4; border-radius: 24px; padding: 32px 26px; display: flex; flex-direction: column; gap: 14px">
+<svg viewBox="0 0 48 48" style="width: 44px; height: 44px" fill="none" stroke="#2F3E33" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="24" r="18"></circle><path d="M24 6a9 9 0 0 1 0 18a9 9 0 0 0 0 18"></path><circle cx="24" cy="15" r="2" fill="#2F3E33"></circle><circle cx="24" cy="33" r="2" fill="#A5532F" stroke="#A5532F"></circle></svg>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px">Yin</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 300">Long, quiet holds that open deep connective tissue and invite stillness.</p>
+<span style="margin-top: auto; font-size: 13px; color: #52694F">60 min · All levels</span>
+</article>
+
+<article class="rv" style="background: #2F3E33; color: #EFE6D4; border-radius: 24px; padding: 32px 26px; display: flex; flex-direction: column; gap: 14px">
+<svg viewBox="0 0 48 48" style="width: 44px; height: 44px" fill="none" stroke="#EFE6D4" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M6 24h8c4 0 4-8 8-8s4 16 8 16 4-8 8-8h4"></path></svg>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px">Pranayama</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 300">A dedicated breathwork session on its own day — techniques to energise, focus or calm.</p>
+<span style="margin-top: auto; font-size: 13px; color: #C9D6C0">30 min · Separate session</span>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- HOW IT WORKS + SCHEDULE -->
+<section class="rv" id="how" data-page="classes" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 64px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #52694F">How it works</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 54px); line-height: 1.08">A space held just for you</h2>
+<p style="margin: 0; font-weight: 300">Private classes are one to one, live on camera, shaped around your body and your time zone. Your first one is free.</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 18px">
+<li style="display: flex; gap: 20px; align-items: flex-start"><span style="flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #A5532F; color: #A5532F; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 22px">1</span><span><strong style="font-weight: 500">Choose your style</strong><br><span style="font-weight: 300; font-size: 15px">Hatha flow, vinyasa, restorative, yin or pranayama.</span></span></li>
+<li style="display: flex; gap: 20px; align-items: flex-start"><span style="flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #A5532F; color: #A5532F; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 22px">2</span><span><strong style="font-weight: 500">Pick a time that suits you</strong><br><span style="font-weight: 300; font-size: 15px">Send a message and we'll find a slot together.</span></span></li>
+<li style="display: flex; gap: 20px; align-items: flex-start"><span style="flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #A5532F; color: #A5532F; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 22px">3</span><span><strong style="font-weight: 500">Roll out your mat</strong><br><span style="font-weight: 300; font-size: 15px">You receive a link — join from your phone or computer.</span></span></li>
+</ol>
+</div>
+<div style="background: #EFE6D4; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
+<img src="img/practice.jpg" alt="Sandra practising yoga on the grass by the sea" data-alt="alt2" width="950" height="850" style="width: 100%; height: auto; display: block">
+<div style="padding: 32px 36px 38px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<span style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; background: #F6F0E4; color: #A5532F; padding: 6px 14px; border-radius: 999px">Coming soon</span>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px; line-height: 1.1">Online group classes</h3>
+<p style="margin: 0; font-weight: 300">Would you like to practise with others? Tell me which days and times suit you, and I'll let you know when the first group opens.</p>
+<a href="https://wa.me/34659531061?text=Hi%20Sandra%21%20I%27d%20like%20to%20join%20an%20online%20group%20class.%20These%20days%20and%20times%20suit%20me%3A%20" data-es="https://wa.me/34659531061?text=%C2%A1Hola%2C%20Sandra%21%20Me%20gustar%C3%ADa%20unirme%20a%20una%20clase%20online%20en%20grupo.%20Estos%20d%C3%ADas%20y%20horas%20me%20vienen%20bien%3A%20" target="_blank" rel="noopener" style="border: 1px solid #2F3E33; color: #2F3E33; text-decoration: none; padding: 13px 26px; border-radius: 999px; font-weight: 500">Tell me when it opens</a>
+</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section class="rv" id="pricing" data-page="pricing" style="background: #CFDDC4; padding: 120px 24px; position: relative">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #3F5243">Pricing</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.08">Simple, with credits</h2>
+<p style="margin: 0; max-width: 540px; font-weight: 300">One credit = one class, in any style. Buy a single class or a pack of five and save.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 24px; align-items: stretch; width: 100%; max-width: 820px; margin: 0 auto">
+
+<article class="rv" style="background: #F6F0E4; border-radius: 28px; padding: 40px 34px; display: flex; flex-direction: column; gap: 18px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px">Single class</h3>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 48px; line-height: 1">First one free</p>
+<p style="margin: 0; font-weight: 300; font-size: 15px">Then 1 credit per private online class, any style. Message me for the current price.</p>
+<ul style="margin: 0; padding: 0 0 0 18px; font-size: 15px; font-weight: 300; display: flex; flex-direction: column; gap: 6px">
+<li>Personal attention, one to one</li>
+<li>Choose your day and time</li>
+</ul>
+<a href="#book" style="margin-top: auto; text-align: center; border: 1px solid #2F3E33; color: #2F3E33; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-weight: 500">Book my free class</a>
+</article>
+
+<article class="rv" style="background: #2F3E33; color: #F6F0E4; border-radius: 28px; padding: 40px 34px; display: flex; flex-direction: column; gap: 18px; position: relative">
+<span style="position: absolute; top: 24px; right: 24px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; background: #A5532F; color: #FBF7EF; padding: 6px 14px; border-radius: 999px">Best value</span>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px">5 credits</h3>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 48px; line-height: 1">Ask me</p>
+<p style="margin: 0; font-weight: 300; font-size: 15px; color: #DCE6D3">5 private classes · lower price per class.</p>
+<ul style="margin: 0; padding: 0 0 0 18px; font-size: 15px; font-weight: 300; display: flex; flex-direction: column; gap: 6px; color: #EFE6D4">
+<li>Mix styles freely</li>
+<li>Build a steady practice</li>
+</ul>
+<a href="#book" style="margin-top: auto; text-align: center; background: #A5532F; color: #FBF7EF; text-decoration: none; padding: 15px 24px; border-radius: 999px; font-weight: 500">Ask about 5 credits</a>
+</article>
+
+
+</div>
+</div>
+</section>
+
+<!-- CIRCLES / WORKSHOPS -->
+<section class="rv" id="circles" data-page="circles" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #52694F">Workshops &amp; gatherings</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.08">Habita <span style="font-style: italic; color: #A5532F">Circles</span></h2>
+</div>
+<p style="margin: 0; font-weight: 300">Gatherings to build a real community. We sit in a circle, talk about wellness, move a little and create together, in groups of 10 to 12 so we truly connect. In English or Spanish.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<article class="rv" style="background: #CFDDC4; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.1">Action Board</h3>
+<p style="margin: 0; font-size: 16px; font-weight: 300">From vision to daily habits. Get clear on the life you want, then turn it into small actions you take every day.</p>
+</article>
+<article class="rv" style="background: #CFDDC4; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.1">How to manifest</h3>
+<p style="margin: 0; font-size: 16px; font-weight: 300">Intention, breath and habit to create what you want.</p>
+</article>
+<article class="rv" style="background: #CFDDC4; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.1">Breathe &amp; Calm</h3>
+<p style="margin: 0; font-size: 16px; font-weight: 300">Simple breathing techniques to release stress and calm the mind.</p>
+</article>
+<article class="rv" style="background: #CFDDC4; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.1">Yoga &amp; Journaling</h3>
+<p style="margin: 0; font-size: 16px; font-weight: 300">A gentle flow, then guided questions to write, reflect and reconnect.</p>
+</article>
+<article class="rv" style="background: #CFDDC4; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.1">Sleep Well</h3>
+<p style="margin: 0; font-size: 16px; font-weight: 300">Yin yoga, breath and deep relaxation for a better night's sleep.</p>
+</article>
+<article class="rv" style="background: #CFDDC4; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.1">Community circle</h3>
+<p style="margin: 0; font-size: 16px; font-weight: 300">An open talk on a wellness topic, to share and connect.</p>
+</article>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="https://wa.me/34659531061?text=Hi%20Sandra%21%20I%27d%20like%20to%20know%20about%20your%20next%20workshop%20or%20circle." data-es="https://wa.me/34659531061?text=%C2%A1Hola%2C%20Sandra%21%20Me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20tu%20pr%C3%B3ximo%20taller%20o%20c%C3%ADrculo." target="_blank" rel="noopener" style="background: #A5532F; color: #FBF7EF; text-decoration: none; padding: 16px 30px; border-radius: 999px; font-weight: 500">Ask about the next workshop</a>
+</div>
+</section>
+
+<!-- COLLABORATIONS -->
+<section class="rv" id="collab" data-page="collab" style="background: #CFDDC4; padding: 120px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 680px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #52694F">Collaborations</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.08">Yoga for your guests and your team</h2>
+<p style="margin: 0; font-weight: 300; font-size: 18px">I teach in hotels, surf camps, retreat centres, studios and companies. In person when I'm nearby, or live online.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px">
+<article class="rv" style="background: #F6F0E4; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.1">Hotels &amp; surf camps</h3>
+<p style="margin: 0; font-size: 16px; font-weight: 300">Morning or sunset classes for your guests, in any style.</p>
+</article>
+<article class="rv" style="background: #F6F0E4; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.1">Retreats &amp; studios</h3>
+<p style="margin: 0; font-size: 16px; font-weight: 300">Guest classes, workshops and breathwork sessions for your programme.</p>
+</article>
+<article class="rv" style="background: #F6F0E4; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.1">Teams &amp; companies</h3>
+<p style="margin: 0; font-size: 16px; font-weight: 300">Sessions to release stress and reconnect, online or in person.</p>
+</article>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px">
+<p style="margin: 0; font-weight: 300; color: #3E4F42">One flat rate per class, whatever style you choose.</p>
+<a href="#book" style="background: #A5532F; color: #FBF7EF; text-decoration: none; padding: 16px 30px; border-radius: 999px; font-weight: 500">Request a booking</a>
+</div>
+</div>
+</section>
+
+<!-- RETREATS -->
+<section class="rv" id="retreats" data-page="retreats" style="background: #2F3E33; color: #F6F0E4; padding: 120px 24px; position: relative; overflow: hidden">
+<svg viewBox="0 0 400 400" style="position: absolute; right: -80px; top: -60px; width: 460px; height: 460px; opacity: 0.5" fill="none" aria-hidden="true">
+<circle cx="200" cy="200" r="180" stroke="#8FA585" stroke-width="1" stroke-dasharray="2 10"></circle>
+<circle cx="200" cy="200" r="130" stroke="#8FA585" stroke-width="1"></circle>
+<path d="M240 90 A80 80 0 1 0 300 220 A64 70 0 1 1 240 90 Z" stroke="#E2A98C" stroke-width="1.4"></path>
+</svg>
+<div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px; position: relative">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #C9D6C0">Coming soon</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.08">Retreats &amp; courses around the world</h2>
+<p style="margin: 0; font-weight: 300; color: #DCE6D3">Days of practice, breath and community in beautiful places — plus short online courses to go deeper at home.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; gap: 18px; align-items: flex-start; padding: 22px 0; border-bottom: 1px solid #4F6253">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; color: #E2A98C">01</span>
+<span><strong style="font-weight: 500">Retreats</strong><br><span style="font-weight: 300; font-size: 15px; color: #DCE6D3">Yoga, pranayama and circles in beautiful places.</span></span>
+</div>
+<div style="display: flex; gap: 18px; align-items: flex-start; padding: 22px 0; border-bottom: 1px solid #4F6253">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; color: #E2A98C">02</span>
+<span><strong style="font-weight: 500">Short courses</strong><br><span style="font-weight: 300; font-size: 15px; color: #DCE6D3">Online programmes on breathwork, habits and a home practice.</span></span>
+</div>
+<div style="padding-top: 12px"><a href="https://wa.me/34659531061?text=Hi%20Sandra%21%20Please%20let%20me%20know%20when%20your%20first%20retreat%20or%20course%20opens." data-es="https://wa.me/34659531061?text=%C2%A1Hola%2C%20Sandra%21%20Av%C3%ADsame%2C%20por%20favor%2C%20cuando%20abras%20tu%20primer%20retiro%20o%20curso." target="_blank" rel="noopener" style="display: inline-block; background: #A5532F; color: #FBF7EF; text-decoration: none; padding: 15px 28px; border-radius: 999px; font-weight: 500">Let me know first</a></div>
+</div>
+</div>
+</section>
+
+<!-- BOOK / CONTACT -->
+<section class="rv" id="book" data-page="all" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #52694F">Book &amp; contact</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.08">Let's begin, gently.</h2>
+<p style="margin: 0; font-weight: 300">Tell me a little about you and what you're looking for. Your request opens in WhatsApp, ready to send, and I'll reply personally to set up your first class.</p>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<a href="https://www.instagram.com/habitayoga_sandra/" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #2F3E33">
+<svg viewBox="0 0 24 24" style="width: 22px; height: 22px" fill="none" stroke="#2F3E33" stroke-width="1.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="#2F3E33"></circle></svg>
+@habitayoga_sandra</a>
+<a href="mailto:hola@habitayoga.com" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #2F3E33">
+<svg viewBox="0 0 24 24" style="width: 22px; height: 22px" fill="none" stroke="#2F3E33" stroke-width="1.4" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+hola@habitayoga.com</a>
+<a href="https://wa.me/34659531061" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #2F3E33">
+<svg viewBox="0 0 24 24" style="width: 22px; height: 22px" fill="none" stroke="#2F3E33" stroke-width="1.4" aria-hidden="true"><path d="M5 19l1.5-4A8 8 0 1 1 9 18z"></path></svg>
+WhatsApp +34 659 531 061</a>
+</div>
+</div>
+<form id="bk" aria-label="Booking request" style="background: #EFE6D4; border-radius: 28px; padding: 40px 36px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-name" style="font-size: 14px; font-weight: 500">Name</label><input id="f-name" type="text" autocomplete="given-name" required style="min-height: 48px; padding: 0 16px; border-radius: 14px; border: 1px solid #CDBF9F; background: #F6F0E4; font-family: inherit; font-size: 15px; color: #2F3E33"></div>
+
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-type" style="font-size: 14px; font-weight: 500">I'm interested in</label>
+<select id="f-type" style="min-height: 48px; padding: 0 16px; border-radius: 14px; border: 1px solid #CDBF9F; background: #F6F0E4; font-family: inherit; font-size: 15px; color: #2F3E33">
+<option value="My free first class">My free first class</option>
+<option value="A private class (1 credit)">A private class (1 credit)</option>
+<option value="A pack of 5 credits">A pack of 5 credits</option>
+<option value="A booking for my hotel or business">A booking for my hotel or business</option>
+<option value="A workshop or circle">A workshop or circle</option>
+<option value="Online group classes">Online group classes</option>
+<option value="Retreats &amp; courses">Retreats &amp; courses</option>
+</select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-style" style="font-size: 14px; font-weight: 500">Preferred style</label>
+<select id="f-style" style="min-height: 48px; padding: 0 16px; border-radius: 14px; border: 1px solid #CDBF9F; background: #F6F0E4; font-family: inherit; font-size: 15px; color: #2F3E33">
+<option value="Hatha Flow">Hatha Flow</option>
+<option value="Vinyasa">Vinyasa</option>
+<option value="Restorative">Restorative</option>
+<option value="Yin">Yin</option>
+<option value="Pranayama">Pranayama</option>
+<option value="Not sure yet — help me choose">Not sure yet — help me choose</option>
+</select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-msg" style="font-size: 14px; font-weight: 500">Message &amp; time zone</label><textarea id="f-msg" rows="4" style="padding: 14px 16px; border-radius: 14px; border: 1px solid #CDBF9F; background: #F6F0E4; font-family: inherit; font-size: 15px; color: #2F3E33; resize: vertical"></textarea></div>
+<button type="submit" style="min-height: 52px; border-radius: 999px; border: none; background: #A5532F; color: #FBF7EF; font-family: inherit; font-size: 16px; font-weight: 500; cursor: pointer">Send on WhatsApp</button>
+<p id="bk-msg" role="status" style="margin: 0; font-size: 14px; color: #3F5243"></p>
+</form>
+</section>
+
+
+</div>
+<script src="i18n.js"></script>
+<script>
+(function(){
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});els.forEach(function(el){io.observe(el)});}
+else els.forEach(function(el){el.classList.add('in')});
+var f=document.getElementById('bk');
+f.addEventListener('submit',function(e){
+e.preventDefault();
+var v=function(id){return document.getElementById(id).value.trim()};
+var t=window.HY.msg(v);
+var u="https://wa.me/34659531061?text="+encodeURIComponent(t);
+var m=document.getElementById('bk-msg');
+m.textContent=window.HY.d().m1+' ';
+var a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.textContent=window.HY.d().m2;m.appendChild(a);m.appendChild(document.createTextNode('.'));
+window.open(u,'_blank','noopener');
+});
+})();
+</script>
+<script>
+(function(){
+var PG=['home','about','classes','pricing','circles','collab','retreats'];
+function route(){
+var id=decodeURIComponent(location.hash.slice(1))||'top',el=document.getElementById(id),box=el&&el.closest('[data-page]'),pg=box?box.getAttribute('data-page'):'home';
+var keep=pg==='all';
+if(keep){pg=document.body.getAttribute('data-cur')||'home'}
+document.body.setAttribute('data-cur',pg);document.querySelectorAll('[data-page]').forEach(function(s){s.classList.toggle('on',s.getAttribute('data-page')===pg)});
+document.querySelectorAll('.navwrap nav a,.navwrap header>a').forEach(function(a){var t=document.getElementById(a.getAttribute('href').slice(1)),b=t&&t.closest('[data-page]');if(b&&b.getAttribute('data-page')===pg&&a.parentElement.tagName==='NAV'&&a.getAttribute('href')!=='#book')a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+document.querySelectorAll('[data-page]').forEach(function(s){if(getComputedStyle(s).display!=='none')s.querySelectorAll('.rv').forEach(function(r){r.classList.add('in')});if(s.classList.contains('rv')&&getComputedStyle(s).display!=='none')s.classList.add('in')});
+if(el&&(keep||id!==box.id||id==='how'))el.scrollIntoView();else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
